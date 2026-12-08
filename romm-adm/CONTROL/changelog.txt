@@ -1,3 +1,7 @@
+5.5.1
+Updated to the latest version of RomM, please check here for migrations before updating, and please be patient after updates, it may take time for the database to migrate to the new version
+https://github.com/rommapp/romm/releases/tag/5.5.0
+
 5.4.0
 What I (Orbernator have fixed):
 Patched (Hopefully) a issue when updating my apps, which leaves the image behind, filling up the hard drive. Now, it should prune all images, deleting all images not referenced by any container. This does affect all of my, and others apps, but should not cause any issues.
